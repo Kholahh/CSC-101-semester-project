@@ -1,0 +1,7 @@
+CL 101: enter UIIT block, turn left, last room on left at the end of corridor, along IT masjid.
+CL 102: enter UIIT block, turn left, at the end of the corridor, 2nd last room at left
+CL 103: enter UIIT block, turn left, on the right after photocopy shop
+CL 201: enter UIIT block, go upstairs, turn right, 1st classroom on the left
+CL 202: enter UIIT block, go upstairs, turn right, 2nd classroom on the left
+Cl 203: enter UIIT block, go upstairs, turn right, 3rd classroom on the left
+Cl 204: enter UIIT block, go upstairs, turn right, 4rth classroom on the left

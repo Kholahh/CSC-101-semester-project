@@ -1,0 +1,4 @@
+LT 101: enter UIIT block, cross badminton court, at the right in front corridor
+LT 103: enter UIIT block, cross badminton court, at the left in front corridor
+LT 201: enter UIIT block, go upstairs, turn right, go straight, turn right, 2nd room at left
+LT 202: enter UIIT block, go upstairs, turn right, go straight, turn right, 1st room at left

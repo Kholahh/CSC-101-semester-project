@@ -1,0 +1,10 @@
+Lab 101: enter UIIT block, turn right, turn left from end of corridors,  1st room on the right
+Lab 102: enter UIIT block, turn right, turn left from end of corridors,  2nd room on the right
+Lab 103: enter UIIT block, turn right, turn left from end of corridors,  3rd room on the right
+Lab 201: enter UIIT block, go upstairs, turn right, go straight, turn right, go straight, turn left at end of corridor 
+Lab 202: enter UIIT block, go upstairs, turn right, go straight, turn right, go straight, turn left at end of corridor
+Lab 203: enter UIIT block, go upstairs, turn right, go straight, turn right, go straight, turn right, 1st room at left.
+Lab 204: enter UIIT block, go upstairs, turn right, go straight, turn right, go straight, turn right, 2nd room at left.
+Lab 205: enter UIIT block, go upstairs, turn right, go straight, turn right, go straight, turn right, 3rd room at left.
+Lab 206: enter UIIT block, go upstairs, turn right, 2nd room at right
+HRD lab 206: enter UIIT block, go upstairs, turn right, go straight, turn right, go straight, turn right, last room at right
